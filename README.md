@@ -25,7 +25,7 @@ It's a rewrite in Go of [JustMyToots](https://github.com/cookiemumbles/justmytoo
 
 mensagens shows posts written by other people on a public page, so it is tested against what would hurt: a page for someone who didn't ask for one, a post that isn't public, and post HTML that could inject markup or script. What is done today (2026-11-08):
 
-**Every pipeline.** GitLab CI ([`.gitlab-ci.yml`](.gitlab-ci.yml), plus the shared security stage from `open/gcn/ci-templates`, file `security.yml`). The test job runs on every pipeline; the security stage runs on every merge request and every push to `main`; the image is built and published only from `main`.
+**Every pipeline.** GitLab CI ([`.gitlab-ci.yml`](.gitlab-ci.yml), plus the shared security stage from `open/base/ci-templates`, file `security.yml`). The test job runs on every pipeline; the security stage runs on every merge request and every push to `main`; the image is built and published only from `main`.
 
 - Blocking (the pipeline fails and no image is published):
   - `go vet`, a `gofmt` check, and the full test suite (no services needed: the tests use a fake instance);

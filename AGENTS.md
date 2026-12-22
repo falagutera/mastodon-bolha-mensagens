@@ -28,6 +28,7 @@ OAuth app (README, Install); `JUSTMYTOOTS_BASE_URL` (or one of `JUSTMYTOOTS_LEGA
 | File | What |
 |---|---|
 | `main.go` | config from `JUSTMYTOOTS_*` env, HTTP server timeouts, `-healthcheck` |
+| `ops.go`, `ops_test.go` | `/metrics`, `/livez`, `/readyz`, the stop and JSON logs (goweb `metrics`, `probe`, `logkit`; its decisions 0018, 0020): `/metrics` only on the JUSTMYTOOTS_METRICS_LISTEN listener, never on the app's port |
 | `server.go` | routes, `securityHeaders` (CSP), `parseHandle`, `/@name` handler, filters, the cache (`listing`, `remember`) |
 | `mastodon.go` | the public API client (`lookup`, `posts`) and `consented` (the opt-in check) |
 | `render.go` | `postPolicy` (bluemonday), `sanitize`, emoji in text nodes only, `newPost` (CW, sensitive media, counters) |

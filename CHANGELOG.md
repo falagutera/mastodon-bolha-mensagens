@@ -3,6 +3,13 @@
 All notable changes to mensagens. Versions follow [SemVer](https://semver.org/); images are
 published as `registry.gutocarvalho.net/images/justmytoots:<version>-<build>`.
 
+## 0.4.0 — 2026-12-22
+
+- `/livez` and `/readyz`, for Kubernetes: the first says the process answers, the second that it can take requests (it is not stopping).
+- A stop or an update no longer cuts the requests in progress.
+- `/metrics` for Prometheus, on a port of its own: `JUSTMYTOOTS_METRICS_LISTEN` (e.g. `:9090`), off by default.
+- The log is one JSON object per line, plain text on a terminal.
+
 ## 0.3.1 — 2026-11-13
 
 - **The repository is now `open/bolha/mensagens`** (the old path `open/bolha/justmytoots` redirects), and the app calls itself mensagens in the footer, the release notes and the docs. Settings (`JUSTMYTOOTS_*`), the image (`images/justmytoots`) and the cookies keep their names.

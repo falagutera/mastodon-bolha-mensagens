@@ -149,6 +149,7 @@ What changed in each version is in [CHANGELOG.md](CHANGELOG.md), which the app a
 | `JUSTMYTOOTS_SECRET` | yes |  | Signs the session cookie. |
 | `JUSTMYTOOTS_LANG` | no | `en` | `en` or `pt`, when the browser asks for neither. |
 | `JUSTMYTOOTS_LISTEN` | no | `:8080` | Address inside the container. |
+| `JUSTMYTOOTS_METRICS_LISTEN` | no | off | Where `/metrics` (Prometheus) listens, like `:9090`: a port of its own, with no sign-in. Never publish it. |
 
 ## How it works
 
